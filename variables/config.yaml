@@ -1,0 +1,37 @@
+APP:
+  NAME: "Medi-Predictor"
+  TITLE: "Medi-Predictor — Real-Time Multi-Disease Risk Assessment"
+  DESCRIPTION: "Configurable ML-powered screening dashboard for Diabetes, Heart Disease, Parkinson's Disease, and symptom triage."
+  PAGE_ICON: "🩺"
+  LAYOUT: "wide"
+  VERSION: "4.0"
+
+PATHS:
+  USERS_DB: "data/users/user_db.json"
+  HISTORY_DIR: "data/history"
+  EXPORT_DIR: "data/exports"
+
+MODELS:
+  diabetes:
+    display_name: "Diabetes Risk Prediction"
+    path: "models/diabetes_model.sav"
+    positive_label: 1
+    negative_message: "No diabetes risk pattern detected."
+    positive_message: "Diabetes risk pattern detected. Please consult a doctor."
+  heart:
+    display_name: "Heart Disease Risk Prediction"
+    path: "models/heart_disease_model.sav"
+    positive_label: 1
+    negative_message: "No heart disease risk pattern detected."
+    positive_message: "Heart disease risk pattern detected. Please consult a cardiologist."
+  parkinsons:
+    display_name: "Parkinson's Disease Risk Prediction"
+    path: "models/parkinsons_model.sav"
+    positive_label: 1
+    negative_message: "Healthy voice pattern detected."
+    positive_message: "Parkinson's risk pattern detected. Please consult a neurologist."
+
+EXPORT:
+  SAVE_HISTORY: true
+  ALLOW_CSV_DOWNLOAD: true
+  ALLOW_JSON_DOWNLOAD: true

@@ -1,0 +1,63 @@
+diabetes:
+  - {name: Pregnancies, label: Number of Pregnancies, type: int, min: 0, max: 20, default: 0, step: 1, group: Patient Profile}
+  - {name: Glucose, label: Glucose Level, type: int, min: 0, max: 300, default: 100, step: 1, group: Clinical Vitals}
+  - {name: BloodPressure, label: Blood Pressure, type: int, min: 0, max: 220, default: 80, step: 1, group: Clinical Vitals}
+  - {name: SkinThickness, label: Skin Thickness, type: int, min: 0, max: 100, default: 20, step: 1, group: Clinical Vitals}
+  - {name: Insulin, label: Insulin Level, type: int, min: 0, max: 1000, default: 80, step: 1, group: Clinical Vitals}
+  - {name: BMI, label: BMI, type: float, min: 0.0, max: 80.0, default: 25.0, step: 0.1, group: Patient Profile}
+  - {name: DiabetesPedigreeFunction, label: Diabetes Pedigree Function, type: float, min: 0.0, max: 3.0, default: 0.5, step: 0.01, group: Patient Profile}
+  - {name: Age, label: Age, type: int, min: 1, max: 120, default: 30, step: 1, group: Patient Profile}
+
+heart:
+  - {name: age, label: Age, type: int, min: 1, max: 120, default: 45, step: 1, group: Demographics}
+  - name: sex
+    label: Sex
+    type: select
+    default: Male
+    group: Demographics
+    options: {Male: 1, Female: 0}
+  - {name: cp, label: Chest Pain Type, type: int, min: 0, max: 3, default: 0, step: 1, group: ECG & Pain}
+  - {name: trestbps, label: Resting Blood Pressure, type: int, min: 80, max: 220, default: 120, step: 1, group: Vitals}
+  - {name: chol, label: Cholesterol, type: int, min: 100, max: 700, default: 200, step: 1, group: Vitals}
+  - name: fbs
+    label: Fasting Blood Sugar > 120
+    type: select
+    default: No
+    group: Vitals
+    options: {No: 0, Yes: 1}
+  - {name: restecg, label: Resting ECG Result, type: int, min: 0, max: 2, default: 0, step: 1, group: ECG & Pain}
+  - {name: thalach, label: Maximum Heart Rate, type: int, min: 60, max: 240, default: 150, step: 1, group: Vitals}
+  - name: exang
+    label: Exercise Induced Angina
+    type: select
+    default: No
+    group: ECG & Pain
+    options: {No: 0, Yes: 1}
+  - {name: oldpeak, label: ST Depression, type: float, min: 0.0, max: 10.0, default: 1.0, step: 0.1, group: ECG & Pain}
+  - {name: slope, label: Slope, type: int, min: 0, max: 2, default: 1, step: 1, group: ECG & Pain}
+  - {name: ca, label: Major Vessels, type: int, min: 0, max: 3, default: 0, step: 1, group: ECG & Pain}
+  - {name: thal, label: Thal, type: int, min: 1, max: 3, default: 2, step: 1, group: ECG & Pain}
+
+parkinsons:
+  - {name: fo, label: MDVP Fo Hz, type: float, min: 0.0, max: 400.0, default: 120.0, step: 0.001, group: Frequency}
+  - {name: fhi, label: MDVP Fhi Hz, type: float, min: 0.0, max: 600.0, default: 150.0, step: 0.001, group: Frequency}
+  - {name: flo, label: MDVP Flo Hz, type: float, min: 0.0, max: 300.0, default: 90.0, step: 0.001, group: Frequency}
+  - {name: Jitter_percent, label: MDVP Jitter %, type: float, min: 0.0, max: 1.0, default: 0.005, step: 0.0001, group: Jitter Shimmer}
+  - {name: Jitter_Abs, label: MDVP Jitter Abs, type: float, min: 0.0, max: 1.0, default: 0.00003, step: 0.00001, group: Jitter Shimmer}
+  - {name: RAP, label: MDVP RAP, type: float, min: 0.0, max: 1.0, default: 0.003, step: 0.0001, group: Jitter Shimmer}
+  - {name: PPQ, label: MDVP PPQ, type: float, min: 0.0, max: 1.0, default: 0.003, step: 0.0001, group: Jitter Shimmer}
+  - {name: DDP, label: Jitter DDP, type: float, min: 0.0, max: 1.0, default: 0.009, step: 0.0001, group: Jitter Shimmer}
+  - {name: Shimmer, label: MDVP Shimmer, type: float, min: 0.0, max: 1.0, default: 0.03, step: 0.0001, group: Jitter Shimmer}
+  - {name: Shimmer_dB, label: MDVP Shimmer dB, type: float, min: 0.0, max: 2.0, default: 0.3, step: 0.001, group: Jitter Shimmer}
+  - {name: APQ3, label: Shimmer APQ3, type: float, min: 0.0, max: 1.0, default: 0.015, step: 0.0001, group: Jitter Shimmer}
+  - {name: APQ5, label: Shimmer APQ5, type: float, min: 0.0, max: 1.0, default: 0.017, step: 0.0001, group: Jitter Shimmer}
+  - {name: APQ, label: MDVP APQ, type: float, min: 0.0, max: 1.0, default: 0.025, step: 0.0001, group: Jitter Shimmer}
+  - {name: DDA, label: Shimmer DDA, type: float, min: 0.0, max: 1.0, default: 0.045, step: 0.0001, group: Jitter Shimmer}
+  - {name: NHR, label: NHR, type: float, min: 0.0, max: 1.0, default: 0.02, step: 0.0001, group: Harmonics}
+  - {name: HNR, label: HNR, type: float, min: 0.0, max: 50.0, default: 20.0, step: 0.001, group: Harmonics}
+  - {name: RPDE, label: RPDE, type: float, min: 0.0, max: 2.0, default: 0.5, step: 0.001, group: Harmonics}
+  - {name: DFA, label: DFA, type: float, min: 0.0, max: 2.0, default: 0.7, step: 0.001, group: Harmonics}
+  - {name: spread1, label: spread1, type: float, min: -10.0, max: 5.0, default: -5.0, step: 0.001, group: Harmonics}
+  - {name: spread2, label: spread2, type: float, min: 0.0, max: 2.0, default: 0.2, step: 0.001, group: Harmonics}
+  - {name: D2, label: D2, type: float, min: 0.0, max: 5.0, default: 2.0, step: 0.001, group: Harmonics}
+  - {name: PPE, label: PPE, type: float, min: 0.0, max: 1.0, default: 0.2, step: 0.001, group: Harmonics}

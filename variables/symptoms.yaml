@@ -1,0 +1,33 @@
+conditions:
+  Heart Attack:
+    severity: Critical
+    symptoms: [Chest Pain, Shortness of Breath, Pain in Left Arm, Sweating, Nausea, Lightheadedness]
+    advice: "Call emergency services immediately. Do not drive yourself."
+  Stroke:
+    severity: Critical
+    symptoms: [Sudden Numbness, Slurred Speech, Confusion, Vision Trouble, Severe Headache, Balance Loss]
+    advice: "Call emergency services immediately. Note the time symptoms started."
+  Appendicitis:
+    severity: High
+    symptoms: [Sharp Pain Lower Right Abdomen, Nausea, Vomiting, Fever, Loss of Appetite]
+    advice: "Seek urgent medical evaluation."
+  Diabetes Type 2:
+    severity: Medium
+    symptoms: [Increased Thirst, Frequent Urination, Unexplained Weight Loss, Extreme Hunger, Blurred Vision, Fatigue]
+    advice: "Consult a doctor and use the diabetes risk tool."
+  COVID-19:
+    severity: Medium
+    symptoms: [Fever, Dry Cough, Loss of Taste Smell, Shortness of Breath, Fatigue, Sore Throat]
+    advice: "Test, isolate, and monitor breathing."
+  Migraine:
+    severity: Medium
+    symptoms: [Severe Pulsing Headache, Sensitivity to Light, Sensitivity to Sound, Nausea, Visual Aura]
+    advice: "Rest in a dark room and consult a neurologist if frequent."
+  Common Cold:
+    severity: Low
+    symptoms: [Sneezing, Runny Nose, Sore Throat, Mild Cough, Low Fever, Watery Eyes]
+    advice: "Rest, fluids, and symptom monitoring."
+  Parkinsons Disease:
+    severity: Medium
+    symptoms: [Tremors, Slowed Movement, Rigid Muscles, Changes in Speech, Impaired Balance]
+    advice: "Consult a neurologist and use the Parkinson's risk tool."
